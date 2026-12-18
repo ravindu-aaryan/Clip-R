@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_overlay_needed">Allow ClipVault to display over other apps to use the Quick Settings tile.</string>
+</resources>

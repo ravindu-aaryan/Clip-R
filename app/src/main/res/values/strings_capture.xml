@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Extra (localizable) labels of "Copy" buttons/menu items used as copy signals.
+         android.R.string.copy and the English defaults are always included as well. -->
+    <string-array name="capture_copy_labels" translatable="true">
+        <item>Copy</item>
+        <item>Copy link</item>
+        <item>Copy text</item>
+        <item>Copy link address</item>
+    </string-array>
+
+    <!-- Results of a capture (bubble badge / toasts). Never include clip content. -->
+    <string name="capture_saved">Saved</string>
+    <string name="capture_already_saved">Already saved</string>
+    <string name="capture_nothing_to_save">Nothing to save</string>
+    <string name="capture_skipped_sensitive">Not saved: marked sensitive</string>
+    <string name="capture_skipped_blocklisted">Not saved: app is blocklisted</string>
+    <string name="capture_skipped_disabled">Capture is turned off</string>
+    <string name="capture_skipped_too_large">Not saved: too large</string>
+    <string name="capture_read_failed">Couldn\'t read the clipboard</string>
+
+    <!-- Shown by the UI when CaptureCoordinator.failureCount > 0. -->
+    <string name="capture_failure_hint">Automatic capture couldn\'t read the clipboard. Tap or long-press the bubble to capture manually.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipVault</string>
+    <string name="a11y_description">Lets ClipVault notice when you copy text so it can save the copy to your private vault. It only watches for copy events, skips copies that Android marks as sensitive (such as password manager copies), and never sends anything off the device.</string>
+    <string name="tile_label">ClipVault</string>
+</resources>

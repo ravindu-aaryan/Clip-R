@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_prompt_title">Unlock ClipVault</string>
+    <string name="auth_prompt_subtitle">Confirm it\'s you to view your clipboard history</string>
+    <string name="auth_no_secure_lock">Set a screen lock to use ClipVault</string>
+</resources>

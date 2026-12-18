@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_details">Details</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_reveal">Reveal</string>
+    <string name="action_hide">Hide</string>
+    <string name="action_clear_unpinned">Clear unpinned</string>
+    <string name="action_clear_all">Clear all</string>
+
+    <!-- Types / filters -->
+    <string name="filter_all">All</string>
+    <string name="type_text">Text</string>
+    <string name="type_url">URL</string>
+    <string name="type_email">Email</string>
+    <string name="type_phone">Phone</string>
+    <string name="type_otp">OTP</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_more_actions">More actions</string>
+    <string name="cd_pinned">, pinned</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_bubble_toggle">Show floating bubble</string>
+    <string name="cd_max_items_slider">Maximum number of saved items</string>
+    <string name="cd_clip_masked">%1$s clip, hidden, copied %2$s%3$s</string>
+    <string name="cd_clip_revealed">%1$s clip: %2$s, copied %3$s%4$s</string>
+
+    <!-- History -->
+    <string name="search_hint">Search clips</string>
+    <string name="snackbar_copied">Copied to clipboard</string>
+    <string name="empty_title">No clips yet</string>
+    <string name="empty_body">Copy something in any app and it shows up here. If nothing appears, check the accessibility and overlay permissions in setup, or long-press the floating bubble to capture manually.</string>
+    <string name="empty_filtered_title">No matches</string>
+    <string name="empty_filtered_body">Try a different search or filter.</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Clip details</string>
+    <string name="detail_first_copied">First copied: %1$s</string>
+    <string name="detail_last_copied">Last copied: %1$s</string>
+    <string name="detail_source">Source: %1$s</string>
+    <string name="detail_length">Length: %1$d characters</string>
+    <string name="delete_confirm_title">Delete this clip?</string>
+    <string name="delete_confirm_body">This clip will be permanently removed from the vault.</string>
+
+    <!-- Lock -->
+    <string name="lock_title">ClipVault is locked</string>
+    <string name="lock_body">Unlock with your fingerprint, face, or screen lock to see your clipboard history.</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_authenticating">Waiting for authentication…</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_capture">Capture</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_section_privacy">Privacy and lock</string>
+    <string name="settings_section_bubble">Floating bubble</string>
+    <string name="settings_section_data">Data</string>
+    <string name="setting_capture">Capture clipboard</string>
+    <string name="setting_capture_desc">Save text you copy in other apps.</string>
+    <string name="setting_aggressive">Aggressive detection</string>
+    <string name="setting_aggressive_desc">Also detect copies from text selection. May trigger more clipboard-access notices.</string>
+    <string name="setting_blocklist">Blocked apps (%1$d)</string>
+    <string name="setting_max_items">Maximum items: %1$d</string>
+    <string name="setting_expiry">Delete unpinned clips after</string>
+    <string name="expiry_off">Never</string>
+    <string name="expiry_hours">%1$d h</string>
+    <string name="setting_mask">Mask previews</string>
+    <string name="setting_mask_desc">Hide clip contents in lists until you reveal them.</string>
+    <string name="setting_lock_timeout">Lock after inactivity</string>
+    <string name="timeout_seconds">%1$d s</string>
+    <string name="setting_bubble">Show bubble</string>
+    <string name="setting_bubble_desc">A draggable bubble for quick access over other apps.</string>
+    <string name="clear_unpinned_title">Clear unpinned clips?</string>
+    <string name="clear_unpinned_body">All clips except pinned ones will be permanently deleted.</string>
+    <string name="clear_all_title">Clear all clips?</string>
+    <string name="clear_all_body">Every clip, including pinned ones, will be permanently deleted. This cannot be undone.</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <!-- Blocklist -->
+    <string name="blocklist_title">Blocked apps</string>
+    <string name="blocklist_explainer">Copies made in checked apps are never saved.</string>
+    <string name="blocklist_search_hint">Search apps</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Set up ClipVault</string>
+    <string name="setup_intro">ClipVault needs a few permissions to notice copies in other apps and show its bubble. Everything stays on this device.</string>
+    <string name="setup_key_reset">The vault key was lost, so the previous history was erased and a new vault was created.</string>
+    <string name="setup_status_done">Done</string>
+    <string name="setup_status_todo">Needed</string>
+    <string name="setup_grant">Grant</string>
+    <string name="setup_a11y_title">Accessibility service</string>
+    <string name="setup_a11y_body">Lets ClipVault notice when you copy. Open accessibility settings and enable ClipVault. If the switch is greyed out because the app was sideloaded, open App info, tap the three-dot menu and choose Allow restricted settings, then try again.</string>
+    <string name="setup_open_a11y">Open accessibility settings</string>
+    <string name="setup_open_app_info">Open App info</string>
+    <string name="setup_overlay_title">Display over other apps</string>
+    <string name="setup_overlay_body">Needed for the floating bubble and quick panel.</string>
+    <string name="setup_notif_title">Notifications</string>
+    <string name="setup_notif_body">Shows the small ongoing notification while the bubble is active. Optional.</string>
+    <string name="setup_lock_title">Screen lock</string>
+    <string name="setup_lock_body">Set a PIN, pattern, or password so ClipVault can protect your history.</string>
+    <string name="setup_open_security">Open security settings</string>
+    <string name="setup_battery_title">Battery optimization</string>
+    <string name="setup_battery_body">Some phones stop background services. If capture stops working, exclude ClipVault from battery optimization.</string>
+    <string name="setup_open_battery">Open battery settings</string>
+    <string name="setup_continue">Continue</string>
+</resources>
